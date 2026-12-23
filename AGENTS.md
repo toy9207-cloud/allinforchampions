@@ -54,7 +54,7 @@ One-page website for **All In For Champions**, a nonprofit public charity (EIN 4
 
 - The 2026 tournament raised **$42,500** for Golden Circle of Champions. The check presentation photo is `assets/results/check-presentation.webp`; the `#results` section sits right under the hero, and the hero's red button points to it.
 - Thank-you copy credits sponsors, athletes and attendees, and Texas Precious Metals (https://www.facebook.com/texmetals) for letting the charity present the check.
-- A 16-photo gallery from the 2026 tournament (`#gallery`, files in `assets/gallery/`) sits below the results. It is a CSS-columns masonry grid, no JavaScript; each photo links to its full-size file. Alt text describes the scene without naming people, because the photos came without captions. Photographer credit is still needed.
+- A 16-photo gallery from the 2026 tournament (`#gallery`, files in `assets/gallery/`) sits below the results. It is a CSS-columns masonry grid, no JavaScript; each photo links to its full-size file. Alt text describes the scene without naming people, because the photos came without captions. The owner took the photos and asked for no photo credit.
 - The share image is `assets/og-results.jpg` (1200x630, cropped from the check photo).
 - Event copy is in past tense. Before the 2027 event, switch it back to future tense with the new date, players and goal, and update the stats band.
 - The gun safe raffle closed and was removed in December 2026. `raffle/index.html` is now a redirect to `/#results` so old shared links still land; delete it once those links stop mattering. Raffle photos and the Instagram graphic are in git history (commit 39e7062) if needed.
